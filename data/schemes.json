@@ -1,0 +1,105 @@
+[
+  {
+    "id": "pm-kusum",
+    "name": "PM-KUSUM",
+    "about": "Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan. This scheme aims to provide energy security for farmers and increase the share of installed capacity of electric power from non-fossil fuel sources.",
+    "benefits": "60% subsidy for setting up solar pumps and other solar power plants.",
+    "officialLink": "https://pmkusum.mnre.gov.in/",
+    "states": [
+      "All"
+    ],
+    "crops": [
+      "All"
+    ],
+    "tags": [
+      "Subsidy",
+      "Solar",
+      "Energy"
+    ]
+  },
+  {
+    "id": "pmksy",
+    "name": "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)",
+    "about": "Focused on 'Har Khet Ko Pani' and 'Per Drop More Crop'. Provides financial assistance for drip and sprinkler irrigation systems to improve water use efficiency.",
+    "benefits": "Financial assistance for micro-irrigation systems. Up to 55% subsidy for small/marginal farmers.",
+    "officialLink": "https://pmksy.gov.in/",
+    "states": [
+      "All"
+    ],
+    "crops": [
+      "Cotton",
+      "Sugarcane",
+      "Fruits",
+      "Vegetables",
+      "Rice"
+    ],
+    "tags": [
+      "Irrigation",
+      "Drip",
+      "Water Saving"
+    ]
+  },
+  {
+    "id": "atal-bhujal",
+    "name": "Atal Bhujal Yojana",
+    "about": "A central sector scheme for sustainable management of groundwater resources with community participation.",
+    "benefits": "Community-led groundwater management and improved water sustainability in stressed areas.",
+    "officialLink": "https://ataljal.mowr.gov.in/",
+    "states": [
+      "Maharashtra",
+      "Gujarat",
+      "Karnataka",
+      "Madhya Pradesh",
+      "Rajasthan",
+      "Haryana",
+      "Uttar Pradesh"
+    ],
+    "crops": [
+      "All"
+    ],
+    "tags": [
+      "Groundwater",
+      "Sustainability"
+    ]
+  },
+  {
+    "id": "nhm",
+    "name": "National Horticulture Mission (NHM)",
+    "about": "Mission for integrated development of horticulture. Aims to enhance horticulture production, improve nutritional security, and generate employment.",
+    "benefits": "Support for cultivation of Oranges, Mangoes, and other fruits. Subsidies for cold storage and marketing.",
+    "officialLink": "https://midh.gov.in/",
+    "states": [
+      "All"
+    ],
+    "crops": [
+      "Oranges",
+      "Mangoes",
+      "Grapes",
+      "Fruits",
+      "Flowers"
+    ],
+    "tags": [
+      "Horticulture",
+      "Fruits",
+      "Plantation"
+    ]
+  },
+  {
+    "id": "mgnrega-irrigation",
+    "name": "MGNREGA Irrigation Works",
+    "about": "Employment guarantee scheme that includes specialized works for irrigation, canal digging, and farm ponds on individual farmlands.",
+    "benefits": "100% labor cost covered for creating irrigation assets on small/marginal farmer lands.",
+    "officialLink": "https://nrega.nic.in/",
+    "states": [
+      "All"
+    ],
+    "crops": [
+      "All"
+    ],
+    "tags": [
+      "Labor",
+      "Pond",
+      "Asset Creation"
+    ]
+  }
+]
